@@ -1,5 +1,32 @@
 # Changelog
 
+## [4.34.0](https://github.com/GlueOps/cluster-information-help-page-html/compare/v4.33.0...v4.34.0) (2026-12-05)
+
+
+### Features
+
+* **deps:** update dependency @vitejs/plugin-react to v6.2.0 ([#1414](https://github.com/GlueOps/cluster-information-help-page-html/issues/1414)) ([1725513](https://github.com/GlueOps/cluster-information-help-page-html/commit/17255136ffa86f924363f2654a32ab5c2ee5501e))
+* **deps:** update dependency eslint to v10.14.0 ([#1410](https://github.com/GlueOps/cluster-information-help-page-html/issues/1410)) ([5a37c4d](https://github.com/GlueOps/cluster-information-help-page-html/commit/5a37c4d92ae3531ca314483fb60ec90d193c54ba))
+* **deps:** update dependency globals to v17.14.0 ([#1413](https://github.com/GlueOps/cluster-information-help-page-html/issues/1413)) ([8fafb4b](https://github.com/GlueOps/cluster-information-help-page-html/commit/8fafb4b47a9c22634c7e9f5b473afcd2360e3bcb))
+* **deps:** update dependency lucide-react to v1.62.0 ([#1405](https://github.com/GlueOps/cluster-information-help-page-html/issues/1405)) ([acc86b8](https://github.com/GlueOps/cluster-information-help-page-html/commit/acc86b87340424c311fc8118101e739ce454f238))
+* **deps:** update dependency lucide-react to v1.63.0 ([#1407](https://github.com/GlueOps/cluster-information-help-page-html/issues/1407)) ([38a5d68](https://github.com/GlueOps/cluster-information-help-page-html/commit/38a5d68d4fadb2e38b97672d859c4f9d50fa2404))
+* **deps:** update dependency lucide-react to v1.64.0 ([#1408](https://github.com/GlueOps/cluster-information-help-page-html/issues/1408)) ([0933d97](https://github.com/GlueOps/cluster-information-help-page-html/commit/0933d9774258c40929fb1fe072a36f869483450d))
+* **deps:** update dependency lucide-react to v1.65.0 ([#1409](https://github.com/GlueOps/cluster-information-help-page-html/issues/1409)) ([0dc4d09](https://github.com/GlueOps/cluster-information-help-page-html/commit/0dc4d09600dc55751f3bdb0ad1d5aba2dc706b3f))
+* **deps:** update dependency lucide-react to v1.66.0 ([#1411](https://github.com/GlueOps/cluster-information-help-page-html/issues/1411)) ([af70690](https://github.com/GlueOps/cluster-information-help-page-html/commit/af706900c287cdad772d209e67f76dcb9a0f7198))
+* **deps:** update dependency vitest to v5.1.0 ([#1416](https://github.com/GlueOps/cluster-information-help-page-html/issues/1416)) ([a47c5a5](https://github.com/GlueOps/cluster-information-help-page-html/commit/a47c5a509bd9321d07054583ab024d32eca74da3))
+* **deps:** update docker/login-action action to v4.8.0 ([#1420](https://github.com/GlueOps/cluster-information-help-page-html/issues/1420)) ([48b6681](https://github.com/GlueOps/cluster-information-help-page-html/commit/48b66813a90d37c15459b0ad2cf74f6f363a1e87))
+
+
+### Dependencies
+
+* lock file maintenance ([#1276](https://github.com/GlueOps/cluster-information-help-page-html/issues/1276)) ([c4ff397](https://github.com/GlueOps/cluster-information-help-page-html/commit/c4ff397efb6fac5dbdbec0d242f358166c8cffb4))
+* update dependency @vitejs/plugin-react to v6.2.1 ([#1415](https://github.com/GlueOps/cluster-information-help-page-html/issues/1415)) ([0879ab6](https://github.com/GlueOps/cluster-information-help-page-html/commit/0879ab6dbc04b259f7f44071300f92ae21356051))
+* update dependency react-router-dom to v7.18.5 ([#1406](https://github.com/GlueOps/cluster-information-help-page-html/issues/1406)) ([3daec7e](https://github.com/GlueOps/cluster-information-help-page-html/commit/3daec7e71e14b37df77f3217148388861103f01f))
+* update dependency typescript-eslint to v8.72.1 ([#1404](https://github.com/GlueOps/cluster-information-help-page-html/issues/1404)) ([a64ba83](https://github.com/GlueOps/cluster-information-help-page-html/commit/a64ba83d5b0b1477be4f35fa89bd10027da53b75))
+* update nginx:alpine docker digest to 7fc0fb4 ([#1402](https://github.com/GlueOps/cluster-information-help-page-html/issues/1402)) ([dca2da4](https://github.com/GlueOps/cluster-information-help-page-html/commit/dca2da4c5b34495ca7599dbadda1c04ca93b7623))
+* update node.js to 0b8e30c ([#1412](https://github.com/GlueOps/cluster-information-help-page-html/issues/1412)) ([7a1d6be](https://github.com/GlueOps/cluster-information-help-page-html/commit/7a1d6be8c5e911f82d42129093910e13a21d3a54))
+* update node.js to 454d0b0 ([#1417](https://github.com/GlueOps/cluster-information-help-page-html/issues/1417)) ([219cea4](https://github.com/GlueOps/cluster-information-help-page-html/commit/219cea48f2064dc675a45b04e472d8ac8d2a773c))
+
 ## [4.33.0](https://github.com/GlueOps/cluster-information-help-page-html/compare/v4.32.0...v4.33.0) (2026-11-23)
 
 
