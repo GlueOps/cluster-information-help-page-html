@@ -25,3 +25,6 @@ screenshots
 *.njsproj
 *.sln
 *.sw?
+
+# Yarn local state (cache lives outside the project)
+.yarn

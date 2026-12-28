@@ -17,24 +17,29 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
 
       - name: Set up Node.js
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: lts/* # match the node:lts-alpine base image in the Dockerfile
-          cache: npm
+          package-manager-cache: false # release build: never restore a cache another run could have written
+
+      - name: Enable Yarn # version pinned by packageManager in package.json
+        run: npm install -g corepack@0.37.0 && corepack enable
 
       - name: Install dependencies
-        run: npm ci
+        run: yarn install --immutable
 
       - name: Lint
-        run: npm run lint
+        run: yarn lint
 
       - name: Test
-        run: npm run test:run
+        run: yarn test:run
 
       - name: Build
-        run: npm run build
+        run: yarn build
 
   build_tag_push_to_ghcr:
     needs: lint_and_test
@@ -46,6 +51,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
 
       - name: Set up QEMU
         uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1 # v4
