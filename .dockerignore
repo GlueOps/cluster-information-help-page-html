@@ -10,3 +10,5 @@ README.md
 .nyc_output
 coverage
 .vscode
+.yarn
+.scratch

@@ -57,8 +57,9 @@ Requires Node.js (see the `node:lts-alpine` base image in the
 [`Dockerfile`](./Dockerfile) for the supported major version).
 
 ```sh
-npm install
-npm run dev      # Vite dev server on http://localhost:8080
+corepack enable   # once; Node 25+ needs `npm install -g corepack` first
+yarn install
+yarn dev         # Vite dev server on http://localhost:8080
 ```
 
 In dev mode `env-config.js` is not generated, so flags fall back to their
@@ -79,12 +80,12 @@ window._env_ = {
 
 | Command             | Description |
 | ------------------- | ----------- |
-| `npm run dev`       | Start the Vite dev server (port 8080). |
-| `npm run build`     | Type-check (`tsc -b`) and build production assets to `dist/`. |
-| `npm run preview`   | Preview the production build locally. |
-| `npm run lint`      | Run ESLint. |
-| `npm test`          | Run the test suite in watch mode (Vitest). |
-| `npm run test:run`  | Run the test suite once (CI / one-shot). |
+| `yarn dev`       | Start the Vite dev server (port 8080). |
+| `yarn build`     | Type-check (`tsc -b`) and build production assets to `dist/`. |
+| `yarn preview`   | Preview the production build locally. |
+| `yarn lint`      | Run ESLint. |
+| `yarn test`          | Run the test suite in watch mode (Vitest). |
+| `yarn test:run`  | Run the test suite once (CI / one-shot). |
 
 ## Testing
 
@@ -97,8 +98,8 @@ of a whole-page churn. The regions are anchored with `data-testid` attributes in
 `App.tsx`.
 
 ```sh
-npm run test:run        # run once
-npm test                # watch mode
+yarn test:run        # run once
+yarn test                # watch mode
 npx vitest -u           # update snapshots after an INTENTIONAL UI change
 ```
 
@@ -124,7 +125,7 @@ Dockerfile                # Multi-stage: node build -> nginx runtime
 
 - **Container image** — built and pushed to GHCR by
   [`.github/workflows/container_image.yaml`](./.github/workflows/container_image.yaml),
-  which runs on `v*` tags. A `lint_and_test` job (`npm ci` → `lint` → `test:run`
+  which runs on `v*` tags. A `lint_and_test` job (`yarn install --immutable` → `lint` → `test:run`
   → `build`) gates the image build, so a release only publishes when those pass.
 - **Releases** — versioned automatically via release-please
   ([`.github/workflows/release-please.yaml`](./.github/workflows/release-please.yaml)),
